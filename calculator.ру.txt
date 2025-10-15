@@ -13,5 +13,9 @@ def divide(a,b):
 	else
 		return "Ошибка: деление на ноль"
 
-print("Простой калькулятор")
+def power(a,b):
+	return a**b
+
+print("Улучшеный калькулятор")
 print("Доступные операции: +,-,*,/")
+bash
